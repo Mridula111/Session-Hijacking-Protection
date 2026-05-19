@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Behavioral Biometrics - Secure Login</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-keyboard@latest/build/css/index.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-card">
+        <h2>Security Terminal v1.0</h2>
+        <div class="input-group">
+            <input id="username" class="input" placeholder="Username" readonly>
+            <input id="password" type="password" class="input" placeholder="Password" readonly>
+        </div>
+
+        <div class="simple-keyboard"></div>
+
+        <div class="data-preview">
+            <h3>Live Feature Transformation (CSV Data)</h3>
+            <div id="csv-viewer">Key, Dwell(ms), Flight(ms)</div>
+            <button id="download-btn" class="secure-btn">EXPORT DATASET (.CSV)</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/simple-keyboard@latest/build/index.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

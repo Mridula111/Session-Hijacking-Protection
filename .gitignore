@@ -1,0 +1,9 @@
+# Ignore raw data files for security/privacy
+*.csv
+
+# Ignore local python caches
+__pycache__/
+*.pyc
+
+# Ignore model binaries if they are too large
+*.pkl
